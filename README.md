@@ -2,7 +2,7 @@
 
 **Endpoint health, compliance and financial impact in one executive view.**
 
-Created by **DeWon Farris**, Platform Architect · **[Open the live application](https://endpointiq.vercel.app)** · v0.4.1 · Launched December 8, 2026
+Created by **DeWon Farris**, Platform Architect · **[Open the live application](https://endpointiq.vercel.app)** · v0.4.2 · Launched December 8, 2026 · Updated December 18, 2026
 
 ![EndpointIQ executive dashboard showing fleet health, compliance scores and ranked recommendations for 8,500 simulated endpoints](screenshots/dashboard.png)
 
@@ -83,7 +83,7 @@ More in [Security](docs/security.md) and [Engineering and delivery](docs/enginee
 
 ## Public launch validation
 
-EndpointIQ v0.4.1 was checked on the live site as an anonymous visitor on December 8, 2026.
+EndpointIQ v0.4.1 was checked on the live site as an anonymous visitor at launch on December 8, 2026.
 
 | Check | Result |
 |---|---|
@@ -98,6 +98,8 @@ EndpointIQ v0.4.1 was checked on the live site as an anonymous visitor on Decemb
 
 ## About the Architect
 
+![About the Architect page with DeWon Farris's portrait, career highlights and biography](screenshots/about.png)
+
 **DeWon Farris** is the Platform Architect and creator of EndpointIQ, and an enterprise technology and engineering leader with over 18 years of experience. That work spans enterprise architecture, endpoint modernization, cybersecurity, automation and building engineering teams.
 
 Selected career accomplishments, separate from EndpointIQ:
@@ -108,7 +110,15 @@ Selected career accomplishments, separate from EndpointIQ:
 
 > "EndpointIQ represents my vision for unifying fragmented endpoint management ecosystems into a centralized platform for operational intelligence, security governance and executive decision-making."
 
-EndpointIQ was built with AI coding assistance from Claude Code. Product vision, architecture decisions and acceptance remained with the architect. [Read the full profile](https://endpointiq.vercel.app/about).
+EndpointIQ was built with AI coding assistance from Claude Code. Product vision, architecture decisions and acceptance remained with the architect. The portrait on the About page is AI-assisted, and the page says so. [Read the full profile](https://endpointiq.vercel.app/about).
+
+## Release history
+
+| Version | Date | Highlights |
+|---|---|---|
+| v0.4.2 Professional Branding Update | December 18, 2026 | Architect's portrait on About the Architect, with an AI-assisted disclosure. No feature, data, API or security changes |
+| v0.4.1 Test Reliability Maintenance | December 7, 2026 | Browser-test and CI reliability. Public launch followed on December 8 |
+| v0.4.0 Next.js 16 Platform Upgrade | December 3, 2026 | Next.js 16 and Node.js 24, with dependency vulnerabilities at zero |
 
 ## Documentation
 

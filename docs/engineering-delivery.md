@@ -24,7 +24,7 @@ flowchart LR
 
 ## Automated testing strategy
 
-v0.4.1 passes **392 automated tests**:
+v0.4.2 passes **392 automated tests**:
 
 | Type | Count | Focus |
 |---|---|---|
@@ -52,6 +52,8 @@ Two rules keep the results trustworthy:
 | Release | Version tag and release notes, including known limitations and rollback steps |
 | Validate | The live site is checked after deployment |
 
+v0.4.2, the Professional Branding Update on December 18, 2026, followed the same path. The architect approved screenshots in light mode, dark mode and on mobile before anything merged, and the live About page was checked after deployment.
+
 These steps are followed as a process. The hosting plan for the private repository doesn't enforce them automatically.
 
 Claude Code assisted with implementation, testing, investigation and documentation. The architect set the direction, scope and constraints, and approved the release.
@@ -66,7 +68,7 @@ Turning off those files fixed the problem without removing tests or relaxing lim
 
 Before launch, the live site was compared with a local build of the same version. The text of six pages and all 8,500 endpoint records matched, and no unexpected browser errors appeared in the three engines.
 
-After public access was enabled on December 8, 2026, eight checks were run as an anonymous visitor:
+After public access was enabled on December 8, 2026, eight checks were run on v0.4.1 as an anonymous visitor:
 
 | Check | Result |
 |---|---|
